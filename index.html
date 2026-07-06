@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHẠM MINH QUÂN | Thời Trang Cao Cấp & Lịch Lãm</title>
+    <!-- Font chữ sang trọng -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Thư viện Icon FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Notification Bar -->
+    <div class="top-bar">
+        <p>MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN HÀNG TỪ 500.000 ĐỒNG - ĐỔI TRẢ TRONG 30 NGÀY</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <!-- Hamburger Menu cho Mobile (CSS Hack) -->
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            <label for="menu-toggle" class="hamburger-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <!-- Logo -->
+            <a href="#" class="logo">PHẠM MINH QUÂN</a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Trang chủ</a></li>
+                    <li class="dropdown">
+                        <a href="#products">Sản phẩm <i class="fa-solid fa-chevron-down"></i></a>
+                    </li>
+                    <li><a href="#">Bộ sưu tập</a></li>
+                    <li><a href="#">Về chúng tôi</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <!-- User Actions & Cart -->
+            <div class="header-actions">
+                <a href="#" class="action-btn" title="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="action-btn" title="Tài khoản"><i class="fa-regular fa-user"></i></a>
+                <a href="#" class="action-btn cart-btn" title="Giỏ hàng">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">NEW ARRIVALS 2026</span>
+            <h1 class="hero-title">Định Hình Phong Cách Thượng Lưu</h1>
+            <p class="hero-desc">Khám phá những thiết kế tối giản, tinh tế mang đậm dấu ấn cá nhân từ nhà thiết kế Phạm Minh Quân.</p>
+            <a href="#products" class="btn btn-primary">Mua sắm ngay <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Brand Features Section -->
+    <section class="features container">
+        <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+                <h4>Giao hàng hỏa tốc</h4>
+                <p>Nhận hàng trong 2h tại nội thành</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fa-solid fa-arrow-rotate-left"></i>
+            <div>
+                <h4>30 Ngày đổi trả</h4>
+                <p>Đổi trả dễ dàng, không thủ tục rườm rà</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+                <h4>Chất lượng cao cấp</h4>
+                <p>100% chất liệu nhập khẩu chọn lọc</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <main class="container" id="products">
+        <div class="section-header">
+            <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+            <p class="section-subtitle">Cập nhật những xu hướng thời trang mới nhất vừa lên kệ</p>
+        </div>
+
+        <div class="product-grid">
+            
+            <!-- Sản phẩm 1 (Có nhãn SALE) -->
+            <div class="product-card">
+                <div class="product-thumb">
+                    <span class="badge badge-sale">-20%</span>
+                    <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?ixlib=rb-4.2.1&auto=format&fit=crop&w=600&q=80" alt="Áo Blazer">
+                    <div class="product-action-hover">
+                        <button class="btn-quick-add">Thêm vào giỏ hàng</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-cat">Áo Nam</p>
+                    <h3 class="product-name"><a href="#">Blazer Premium Khuy Đúp</a></h3>
+                    <div class="product-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(18)</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="price-current">1.200.000₫</span>
+                        <span class="price-old">1.500.000₫</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 2 (Có nhãn NEW) -->
+            <div class="product-card">
+                <div class="product-thumb">
+                    <span class="badge badge-new">New</span>
+                    <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.2.1&auto=format&fit=crop&w=600&q=80" alt="Sơ mi lụa">
+                    <div class="product-action-hover">
+                        <button class="btn-quick-add">Thêm vào giỏ hàng</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-cat">Sơ mi</p>
+                    <h3 class="product-name"><a href="#">Sơ Mi Lụa Cổ Lãnh Tụ</a></h3>
+                    <div class="product-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(9)</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="price-current">650.000₫</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 3 -->
+            <div class="product-card">
+                <div class="product-thumb">
+                    <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-4.2.1&auto=format&fit=crop&w=600&q=80" alt="Quần Jean">
+                    <div class="product-action-hover">
+                        <button class="btn-quick-add">Thêm vào giỏ hàng</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-cat">Quần Nam</p>
+                    <h3 class="product-name"><a href="#">Quần Jeans Sợi Indigo Cao Cấp</a></h3>
+                    <div class="product-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(32)</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="price-current">850.000₫</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 4 -->
+            <div class="product-card">
+                <div class="product-thumb">
+                    <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.2.1&auto=format&fit=crop&w=600&q=80" alt="Giày Loafer">
+                    <div class="product-action-hover">
+                        <button class="btn-quick-add">Thêm vào giỏ hàng</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <p class="product-cat">Phụ kiện</p>
+                    <h3 class="product-name"><a href="#">Giày Loafer Da Bò Ý</a></h3>
+                    <div class="product-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(45)</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="price-current">2.450.000₫</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container newsletter-box">
+            <h2>Gia Nhập Cộng Đồng Thượng Lưu</h2>
+            <p>Đăng ký nhận thông báo để không bỏ lỡ các bộ sưu tập giới hạn và đặc quyền giảm giá 10% cho đơn hàng đầu tiên.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Nhập email của bạn..." required>
+                <button type="submit">Đăng ký</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 class="footer-logo">PHẠM MINH QUÂN</h3>
+                <p class="footer-about">Tôn vinh vẻ đẹp lịch lãm và tối giản. Chúng tôi đem tới trải nghiệm thời trang may đo sẵn độc bản và dịch vụ tận tâm tuyệt đối.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Đường dẫn nhanh</h4>
+                <ul>
+                    <li><a href="#">Tìm kiếm cửa hàng</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Chính sách đổi trả 30 ngày</a></li>
+                    <li><a href="#">Chương trình VIP Member</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Thông tin liên hệ</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Đường Lê Lợi, Quận 1, TP. Hồ Chí Minh</li>
+                    <li><i class="fa-solid fa-phone"></i> Hotline: 1900 6789</li>
+                    <li><i class="fa-solid fa-envelope"></i> Email: luxury@phamminhquan.vn</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 PHẠM MINH QUÂN Premium. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
